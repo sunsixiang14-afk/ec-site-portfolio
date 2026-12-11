@@ -1,0 +1,13 @@
+header h1{
+    color:white;
+}
+
+header{
+    background-color: cornflowerblue;
+    height: 80px;
+}
+
+*{
+    padding:0px;
+    margin:0px;
+}
